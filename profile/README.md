@@ -1,28 +1,34 @@
-# 松史 · Song Archive
+# 松史
 
-> 记录松，也复刻松。
+> 以人为镜，可以明得失。
 
-一个关于**田松**的私人档案馆，外加一套把他的声音学下来的东西。不是学术项目，也不是官方项目。
+田松，男，土家族，1997 年 11 月生，贵州铜仁人，西安交通大学文学学士，读书交流群管委会群主（正群级）。
 
-## 仓库
+这里是关于他的史料总入口：年表、语录、诗作、评述与影像，持续修史中。
 
-| 仓库 | 是什么 | 入口 |
-|---|---|---|
-| **[tian-song-archive](https://github.com/cstiansong/tian-song-archive)** | 松史：松典、松录、松论、松百科、松·Gallery、松语速成指南……mkdocs 站点，四百多 MB 语料与图库 | [在线浏览](https://cstiansong.github.io/tian-song-archive/) |
-| **[songvoice](https://github.com/cstiansong/songvoice)** | 声音复刻：fork 自 [OmniVoice](https://github.com/k2-fsa/OmniVoice)，9.73 秒参考音零样本克隆，带原始素材、样例、复现脚本与 Agent 手册 | [怎么跑](https://github.com/cstiansong/songvoice) |
+**[→ 进入《松史》在线站点](https://cstiansong.github.io/tian-song-archive/)**
 
-## 松学目录
+## 入门
 
-- **松典** —— 出处与定义
-- **松录** —— 语录与对话
-- **松论** —— 旁人的评述
-- **松百科 / 松语速成指南 / 观松入门指南** —— 入门与索引
-- **松·Gallery** —— 影像
+- [新松学概论](https://cstiansong.github.io/tian-song-archive/松/新松学概论/)
+- [观松入门指南](https://cstiansong.github.io/tian-song-archive/松/观松入门指南/)
+- [松语速成指南](https://cstiansong.github.io/tian-song-archive/松/松语速成指南/)
 
-## 技术栈
+## 史料
 
-`mkdocs` · `Python` · `PyTorch` · `OmniVoice（zero-shot TTS）` · `GitHub Pages`
+- [松史](https://cstiansong.github.io/tian-song-archive/松/松史/) —— 年表与经历
+- [松典](https://cstiansong.github.io/tian-song-archive/松/松典/) —— 诗作与原文
+- [松录](https://cstiansong.github.io/tian-song-archive/松/松录/) —— 语录与对话
+- [松论](https://cstiansong.github.io/tian-song-archive/松/松论/) —— 旁人的评述
+
+## 词条与影像
+
+- [松百科](https://cstiansong.github.io/tian-song-archive/松/松百科/)
+- [观松者](https://cstiansong.github.io/tian-song-archive/松/观松者/)
+- [松·Gallery](<https://github.com/cstiansong/tian-song-archive/blob/main/docs/松/松·Gallery.csv>)
 
 ---
 
-<sub>私人项目：记录一个人的语料，复刻一个人的声音，仅用于本人与朋友圈内的整活。</sub>
+🔊 **[songvoice](https://github.com/cstiansong/songvoice)** 是松史的声音番外：9.73 秒参考音零样本复刻田松说话，附原始录音、测试样例与复现脚本。
+
+<sub>群友自发整理，精力有限，随便搞搞；纠错与投稿见松史站点。</sub>
